@@ -1,6 +1,7 @@
 import { PolymerElement, html } from '@polymer/polymer/polymer-element.js';
 import '@polymer/iron-icons/iron-icons.js';
 import '../icon-toggle.js';
+import '../x-custom.js'
 
 class DemoElement extends PolymerElement {
   static get template() {
